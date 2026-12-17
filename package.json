@@ -1,0 +1,16 @@
+{
+  "name": "aoc26",
+  "version": "0.0.1",
+  "description": "Advent of Code",
+  "author": "Baipyrus",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
