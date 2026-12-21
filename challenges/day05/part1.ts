@@ -12,10 +12,7 @@ const divide = (a: string, b: string) => Math.floor(+a / +b).toString();
 
 const replace = (a: string, b: string, c: string) => a.replaceAll(b, c);
 const octal = (v: string) => parseInt(v).toString(8);
-const backspace = (v: string) => {
-  const sub = v.substring(0, v.length - 1);
-  return sub === "" ? "0" : sub;
-};
+const backspace = (v: string) => v.substring(0, v.length - 1) || "0";
 
 const execute = (inst: string, val: string) => {
   const type = inst.replaceAll(/\d/g, "");
@@ -46,6 +43,7 @@ const execute = (inst: string, val: string) => {
   }
 };
 
+// Brute force all 1-3 button combinations to get all possible values:
 for (let length = 1; length < 4; length++) {
   const combinations = buttons.length ** length;
 
@@ -60,6 +58,7 @@ for (let length = 1; length < 4; length++) {
   }
 }
 
+// Sum all computed possible values together:
 let sum = Array.from(values).reduce((acc, cur) => acc + parseInt(cur), 0);
 
 const t1 = performance.now();
